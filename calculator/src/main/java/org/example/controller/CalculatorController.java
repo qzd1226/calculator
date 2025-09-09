@@ -17,7 +17,7 @@ public class CalculatorController {
         return "pong";
     }
 
-    // 简单的 query 参数方式：/api/add?a=1&b=2
+    // 简单的 query 参数方式：/api/add?a=1&b=2 test
     @GetMapping("/add")
     public CalcResponse add(@RequestParam double a, @RequestParam double b) {
         return new CalcResponse(true, "ok", a + b);
